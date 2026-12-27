@@ -18,8 +18,7 @@ A lab network with a head office and one branch.
 - `network_configs.txt`: device configurations
 
 ## Test Results
-![VLANs](screenshots/02-vlans.png)
-![EtherChannel](screenshots/03-etherchannel.png)
+![VLANs](screenshots/02-vlans.png) ![EtherChannel](screenshots/03-etherchannel.png)
 ![OSPF neighbours](screenshots/04-ospf-neighbors.png)
 ![Successful pings](screenshots/05-ping-success.png)
 ![Guest ACL test](screenshots/06-guest-acl-test.png)
