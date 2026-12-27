@@ -3,7 +3,7 @@
 A lab network with a head office and one branch.
 
 ## Topology
-![Topology](01-topology.png)
+![Topology](01-topology)
 
 ## Features
 - VLANs for HR, IT and Guest, with inter-VLAN routing
